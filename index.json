@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "name": "AV Scrape 官方插件源",
+  "homepage": "https://github.com/jiliang6666/scrape_plugins",
+  "plugins": [
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.scraper.javbus",
+        "name": "JavBus 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "kind": "scraper",
+        "component": "scraper_javbus",
+        "summary": "JavBus：日本影片信息、样品剧照与磁力链接。",
+        "sidebar": {
+          "title": "JavBus",
+          "icon": "bus.fill",
+          "order": 10
+        },
+        "scraper": {
+          "site_id": "javbus"
+        }
+      },
+      "package_url": "packages/javbus-1.0.0.avplugin",
+      "sha256": "df27e9e805139fb5435395270dfda2900e8aba28bf6424e483e92fb8c0d3b2a9",
+      "size": 1163
+    },
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.scraper.jphoo",
+        "name": "JPHoo 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "kind": "scraper",
+        "component": "scraper_jphoo",
+        "summary": "JPHoo：日本影片信息，通过系统 WebKit 会话处理站点验证。",
+        "sidebar": {
+          "title": "JPHoo",
+          "icon": "safari.fill",
+          "order": 20
+        },
+        "scraper": {
+          "site_id": "jphoo"
+        }
+      },
+      "package_url": "packages/jphoo-1.0.0.avplugin",
+      "sha256": "54184921ad3567dc662b14d098ecff530cf5d8a45b7e3492c2977f5628bf8c0a",
+      "size": 1182
+    },
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.scraper.javbooks",
+        "name": "JavBooks 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "kind": "scraper",
+        "component": "scraper_javbooks",
+        "summary": "JavBooks：有码日本影片信息与元数据。",
+        "sidebar": {
+          "title": "JavBooks",
+          "icon": "books.vertical.fill",
+          "order": 30
+        },
+        "scraper": {
+          "site_id": "javbooks"
+        }
+      },
+      "package_url": "packages/javbooks-1.0.0.avplugin",
+      "sha256": "4f27d77dc8bcfa0def8c96c8239885db4cce76a52cf466078b642e1ba1ae6a2a",
+      "size": 1159
+    },
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.scraper.javday",
+        "name": "JavDay 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "kind": "scraper",
+        "component": "scraper_javday",
+        "summary": "JavDay：国产影片信息与番号匹配。",
+        "sidebar": {
+          "title": "JavDay",
+          "icon": "sun.max.fill",
+          "order": 40
+        },
+        "scraper": {
+          "site_id": "javday"
+        }
+      },
+      "package_url": "packages/javday-1.0.0.avplugin",
+      "sha256": "1cb2be0b5929e50693e94662225c93b5fc2333b1c1bb553efbea688fdbc822f8",
+      "size": 1151
+    },
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.scraper.javrate",
+        "name": "JavRate 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "kind": "scraper",
+        "component": "scraper_javrate",
+        "summary": "JavRate：日本与国产综合影片信息及高清图片。",
+        "sidebar": {
+          "title": "JavRate",
+          "icon": "chart.line.uptrend.xyaxis",
+          "order": 50
+        },
+        "scraper": {
+          "site_id": "javrate"
+        }
+      },
+      "package_url": "packages/javrate-1.0.0.avplugin",
+      "sha256": "ac16eafc941d1b1213d525056e580626062d6131c72c735b00f6e8af3ea97559",
+      "size": 1175
+    },
+    {
+      "manifest": {
+        "schema_version": 1,
+        "id": "com.avscrape.huangguo",
+        "name": "黄果",
+        "version": "1.0.0",
+        "min_app_version": "2.9.0",
+        "component": "huangguo",
+        "summary": "浏览、订阅并下载黄果短剧，保存为本地 MP4。",
+        "sidebar": {
+          "title": "黄果",
+          "icon": "play.tv",
+          "order": 40
+        }
+      },
+      "package_url": "packages/huangguo-1.0.0.avplugin",
+      "sha256": "9412a090669da2f188727209a8be71e46167b4e64b1918f853b1a9c7c8045d84",
+      "size": 1279
+    }
+  ]
+}
