@@ -8,17 +8,15 @@ App 默认添加此源，首次刮削前会自动加载并安装 5 个刮削源�
 
 ## 插件包
 
-- `JavBus 刮削源` 1.0.2 — `packages/javbus-1.0.2.avplugin`
-- `JPHoo 刮削源` 1.0.2 — `packages/jphoo-1.0.2.avplugin`
-- `JavBooks 刮削源` 1.0.2 — `packages/javbooks-1.0.2.avplugin`
-- `JavDay 刮削源` 1.0.2 — `packages/javday-1.0.2.avplugin`
-- `JavRate 刮削源` 1.0.2 — `packages/javrate-1.0.2.avplugin`
-- `黄果` 1.0.2 — `packages/huangguo-1.0.2.avplugin`
+- `JavBus 刮削源` 1.0.3 — `packages/javbus-1.0.3.avplugin`
+- `JPHoo 刮削源` 1.0.3 — `packages/jphoo-1.0.3.avplugin`
+- `JavBooks 刮削源` 1.0.3 — `packages/javbooks-1.0.3.avplugin`
+- `JavDay 刮削源` 1.0.3 — `packages/javday-1.0.3.avplugin`
+- `JavRate 刮削源` 1.0.3 — `packages/javrate-1.0.3.avplugin`
+- `黄果` 2.0.0 — `packages/huangguo-2.0.0.avplugin`
 
-## 校验
+## 索引兼容
 
-`index.json` 提供每个 `.avplugin` 的 SHA-256、文件大小、完整插件清单，
-以及从安装包内提取的 `icon_base64` 预览图。
-插件安装仍由 AV Scrape 校验组件、版本和包内清单。第一方刮削源当前是
-`schema_version: 1`，只声明站点和入口；`schema_version: 2` 插件可以携带
-清单声明的 Python 入口或 HTML 工作区页面。
+`index-api-2.json` 提供包含站点实现代码的 API 2 刮削插件和工作区插件。
+旧客户端继续使用 `index.json`，其中五个刮削源保持 schema 1 清单和 1.0.2 包。
+两种索引都提供 `.avplugin` 的 SHA-256、文件大小、完整清单和包内 PNG 预览图。
