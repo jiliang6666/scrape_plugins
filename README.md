@@ -11,9 +11,9 @@ App 默认添加此源，首次刮削前会自动加载并安装 5 个刮削源�
 - `JavBus 刮削源` 1.0.3 — `packages/javbus-1.0.3.avplugin`
 - `JPHoo 刮削源` 1.0.3 — `packages/jphoo-1.0.3.avplugin`
 - `JavBooks 刮削源` 1.0.3 — `packages/javbooks-1.0.3.avplugin`
-- `JavDay 刮削源` 1.0.3 — `packages/javday-1.0.3.avplugin`
+- `JavDay 刮削源` 1.0.4 — `packages/javday-1.0.4.avplugin`
 - `JavRate 刮削源` 1.0.3 — `packages/javrate-1.0.3.avplugin`
-- `黄果` 2.0.0 — `packages/huangguo-2.0.0.avplugin`
+- `黄果` 2.0.1 — `packages/huangguo-2.0.1.avplugin`
 
 ## 索引兼容
 
