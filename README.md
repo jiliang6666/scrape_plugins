@@ -13,7 +13,7 @@ App 默认添加此源，首次刮削前会自动加载并安装 5 个刮削源�
 - `JavBooks 刮削源` 1.0.5 — `packages/javbooks-1.0.5.avplugin`
 - `JavDay 刮削源` 1.0.4 — `packages/javday-1.0.4.avplugin`
 - `JavRate 刮削源` 1.0.3 — `packages/javrate-1.0.3.avplugin`
-- `黄果` 2.0.3 — `packages/huangguo-2.0.3.avplugin`
+- `黄果` 2.0.4 — `packages/huangguo-2.0.4.avplugin`
 
 ## 索引兼容
 
