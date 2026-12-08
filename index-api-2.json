@@ -243,6 +243,77 @@
     {
       "manifest": {
         "schema_version": 2,
+        "id": "com.avscrape.scraper.javdb",
+        "name": "JavDB 刮削源",
+        "version": "1.0.0",
+        "min_app_version": "2.10.3",
+        "kind": "scraper",
+        "runtime": "python",
+        "entry": "plugin.py",
+        "api_version": 2,
+        "component": "scraper_javdb",
+        "summary": "JavDB：影片信息、演员标签与样品剧照，站点验证由系统浏览器会话处理。",
+        "icon": "icon.png",
+        "sidebar": {
+          "title": "JavDB",
+          "icon": "film.fill",
+          "order": 60
+        },
+        "scraper": {
+          "site_id": "javdb",
+          "fields": [
+            "title",
+            "simple_title",
+            "cover",
+            "publish_date",
+            "year",
+            "duration",
+            "director",
+            "manufacturer",
+            "publisher",
+            "series",
+            "tags",
+            "actors",
+            "extrafanart"
+          ],
+          "field_strategies": {
+            "title": [
+              {
+                "id": "translated",
+                "label": "简体中文标题",
+                "default": true
+              },
+              {
+                "id": "origin",
+                "label": "原始日文标题"
+              },
+              {
+                "id": "code_title",
+                "label": "番号 + 标题"
+              }
+            ],
+            "actors": [
+              {
+                "id": "anonymous_placeholder",
+                "label": "缺失时填佚名",
+                "default": true
+              },
+              {
+                "id": "credited_only",
+                "label": "仅使用网站列出的演员"
+              }
+            ]
+          }
+        }
+      },
+      "package_url": "packages/javdb-1.0.0.avplugin",
+      "sha256": "93fedf5d091a42f83e0f33a266cdc7936d727beb8cdfe451c7209a259a2f63c1",
+      "size": 10346,
+      "icon_base64": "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"
+    },
+    {
+      "manifest": {
+        "schema_version": 2,
         "id": "com.avscrape.huangguo",
         "name": "黄果",
         "version": "2.0.4",
