@@ -15,7 +15,7 @@ App 默认添加此源，首次刮削前会自动加载并安装 6 个刮削源�
 - `JavRate 刮削源` 1.0.3 — `packages/javrate-1.0.3.avplugin`
 - `JavDB 刮削源` 1.0.0 — `packages/javdb-1.0.0.avplugin`
 - `黄果` 2.0.12 — `packages/huangguo-2.0.12.avplugin`
-- `SubtitleCat 字幕` 1.0.1 — `packages/subtitlecat-1.0.1.avplugin`
+- `SubtitleCat 字幕` 1.0.2 — `packages/subtitlecat-1.0.2.avplugin`
 
 ## 索引兼容
 
